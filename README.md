@@ -92,8 +92,10 @@ PROCEDURE:
 2.	Observe the output waveforms using a DSO.For obtaining sine wave adjust Rf.
 3.	Measure the output wave frequency and amplitude
 
-## OUTPUT
+## PRACTICAL GRAPH
 <img width="1082" height="1502" alt="image" src="https://github.com/user-attachments/assets/1cd08a68-609d-465c-ad72-34083807bcda" />
+**SIMULATED OUTPUT**
+<img width="1911" height="878" alt="Screenshot 2026-11-03 192544" src="https://github.com/user-attachments/assets/f3fd7be4-f610-428e-be62-3b27ac65cd17" />
 
 ## RESULT
 Thus the RC Phase Shift and Wien Bridge oscillators are designed and tested using op-amp IC 741.
