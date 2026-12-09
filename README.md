@@ -27,9 +27,11 @@ The frequency of oscillation is given by fo = 1/2πRC
 ## WIEN BRIDGE
 
 <img width="570" height="480" alt="image" src="https://github.com/user-attachments/assets/4a8aa73e-4d61-4c11-b62f-b503a95bca39" />
+<img width="1048" height="706" alt="image" src="https://github.com/user-attachments/assets/855c0d27-c568-41bc-9e32-ef69112c6d91" />
 
 ## RC PHASE SHIFT
 <img width="931" height="467" alt="image" src="https://github.com/user-attachments/assets/2e4612c3-0558-41a9-98b8-eee02391e262" />
+<img width="1049" height="854" alt="image" src="https://github.com/user-attachments/assets/ea0c2140-2fbe-45ba-8550-95e05c2af6f0" />
 
 ## MODEL GRAPH:
 ## WEIN BRIDGE
@@ -48,6 +50,7 @@ The frequency of oscillation is given by fo = 1/2πRC
 | 3    |                   |                  |                |
 | 4    |                   |                  |                |
 | 5    |                   |                  |                |
+<img width="1349" height="303" alt="image" src="https://github.com/user-attachments/assets/fdefde23-c57d-4352-b9d7-9d0e3fe4deff" />
 
 ## RC PHASE SHIFT
 
@@ -58,6 +61,7 @@ The frequency of oscillation is given by fo = 1/2πRC
 | 3    |                   |                  |                |
 | 4    |                   |                  |                |
 | 5    |                   |                  |                |
+<img width="1230" height="325" alt="image" src="https://github.com/user-attachments/assets/a7414c98-609c-4e89-8c35-a4ff172ba459" />
 
 ## DESIGN:
 ## RC PHASE SHIFT OSCILLATOR
