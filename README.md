@@ -45,23 +45,13 @@ The frequency of oscillation is given by fo = 1/2πRC
 
 | S.NO | Amplitude (Volts) | Time Period (ms) | Frequency (Hz) |
 |------|-------------------|------------------|----------------|
-| 1    |                   |                  |                |
-| 2    |                   |                  |                |
-| 3    |                   |                  |                |
-| 4    |                   |                  |                |
-| 5    |                   |                  |                |
-<img width="1349" height="303" alt="image" src="https://github.com/user-attachments/assets/fdefde23-c57d-4352-b9d7-9d0e3fe4deff" />
+| 1    |        2.24V      |       0.25ms     |   1.46kHz      |
 
 ## RC PHASE SHIFT
 
 | S.NO | Amplitude (Volts) | Time Period (ms) | Frequency (Hz) |
 |------|-------------------|------------------|----------------|
-| 1    |                   |                  |                |
-| 2    |                   |                  |                |
-| 3    |                   |                  |                |
-| 4    |                   |                  |                |
-| 5    |                   |                  |                |
-<img width="1230" height="325" alt="image" src="https://github.com/user-attachments/assets/a7414c98-609c-4e89-8c35-a4ff172ba459" />
+| 1    |       6.84V       |        5ms       |      50Hz      |
 
 ## DESIGN:
 ## RC PHASE SHIFT OSCILLATOR
